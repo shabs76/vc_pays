@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:path/path.dart';
 import 'package:sqflite/sqflite.dart';
-import 'package:walls_schedules_pay/src/local_store/sqlite/constants.dart';
-import 'package:walls_schedules_pay/src/models/employees_modules.dart';
+import 'package:vcsl_pay/src/local_store/sqlite/constants.dart';
+import 'package:vcsl_pay/src/models/employees_modules.dart';
 
 class SqliteDb {
   late Future<Database> database;

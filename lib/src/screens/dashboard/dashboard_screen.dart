@@ -2,12 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:loading_animation_widget/loading_animation_widget.dart';
 import 'package:material_symbols_icons/symbols.dart';
-import 'package:walls_schedules_pay/src/api/finance_api.dart';
-import 'package:walls_schedules_pay/src/bottom_sheets/withdrawal_amount_adder.dart';
-import 'package:walls_schedules_pay/src/models/finance_modules.dart';
-import 'package:walls_schedules_pay/src/models/user_data_modules.dart';
-import 'package:walls_schedules_pay/src/screens/cash_returns/otp_cashier_confirm.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/api/finance_api.dart';
+import 'package:vcsl_pay/src/bottom_sheets/withdrawal_amount_adder.dart';
+import 'package:vcsl_pay/src/models/finance_modules.dart';
+import 'package:vcsl_pay/src/models/user_data_modules.dart';
+import 'package:vcsl_pay/src/screens/cash_returns/otp_cashier_confirm.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class DashboardScreen extends ConsumerStatefulWidget {
   const DashboardScreen({super.key});

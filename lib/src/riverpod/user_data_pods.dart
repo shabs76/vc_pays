@@ -1,5 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:walls_schedules_pay/src/models/user_data_modules.dart';
+import 'package:vcsl_pay/src/models/user_data_modules.dart';
 
 class _UserDataNotifier extends Notifier<UserDataModel?> {
   UserDataModel? _userData;

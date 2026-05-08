@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:material_symbols_icons/material_symbols_icons.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class PrimaryPendingAmountDialog extends StatefulWidget {
   final double pendingAmount;

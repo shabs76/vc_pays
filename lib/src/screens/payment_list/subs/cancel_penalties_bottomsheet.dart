@@ -2,8 +2,8 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:walls_schedules_pay/src/api/finance_api.dart';
-import 'package:walls_schedules_pay/src/models/finance_modules.dart';
+import 'package:vcsl_pay/src/api/finance_api.dart';
+import 'package:vcsl_pay/src/models/finance_modules.dart';
 
 class CancelPenaltiesBottomsheet extends ConsumerStatefulWidget {
   final String paymentListId;

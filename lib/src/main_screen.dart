@@ -3,16 +3,16 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_symbols_icons/symbols.dart';
-import 'package:walls_schedules_pay/src/destination_control.dart';
-import 'package:walls_schedules_pay/src/dialogs/deposits_mode_selector.dart';
-import 'package:walls_schedules_pay/src/dialogs/payment_mode_selector.dart';
-import 'package:walls_schedules_pay/src/riverpod/user_data_pods.dart';
-import 'package:walls_schedules_pay/src/screens/cash_disbursement/cashier_disbursement.dart';
-import 'package:walls_schedules_pay/src/screens/collection_payments/maka_collection_payments.dart';
-import 'package:walls_schedules_pay/src/screens/deposits/deposits_screen.dart';
-import 'package:walls_schedules_pay/src/screens/make_payments/make_payment_screen.dart';
-import 'package:walls_schedules_pay/src/screens/profile/profile_screen.dart';
-import 'package:walls_schedules_pay/src/riverpod/payment_list_provider.dart';
+import 'package:vcsl_pay/src/destination_control.dart';
+import 'package:vcsl_pay/src/dialogs/deposits_mode_selector.dart';
+import 'package:vcsl_pay/src/dialogs/payment_mode_selector.dart';
+import 'package:vcsl_pay/src/riverpod/user_data_pods.dart';
+import 'package:vcsl_pay/src/screens/cash_disbursement/cashier_disbursement.dart';
+import 'package:vcsl_pay/src/screens/collection_payments/maka_collection_payments.dart';
+import 'package:vcsl_pay/src/screens/deposits/deposits_screen.dart';
+import 'package:vcsl_pay/src/screens/make_payments/make_payment_screen.dart';
+import 'package:vcsl_pay/src/screens/profile/profile_screen.dart';
+import 'package:vcsl_pay/src/riverpod/payment_list_provider.dart';
 
 class DestinationModule {
   final int index;

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:walls_schedules_pay/src/screens/collectors/collectors_list.dart';
-import 'package:walls_schedules_pay/src/screens/dashboard/dashboard_screen.dart';
-import 'package:walls_schedules_pay/src/screens/employees/employees_screen.dart';
-import 'package:walls_schedules_pay/src/screens/payment_list/payment_list_screen.dart';
-import 'package:walls_schedules_pay/src/screens/statements/statement_screen.dart';
+import 'package:vcsl_pay/src/screens/collectors/collectors_list.dart';
+import 'package:vcsl_pay/src/screens/dashboard/dashboard_screen.dart';
+import 'package:vcsl_pay/src/screens/employees/employees_screen.dart';
+import 'package:vcsl_pay/src/screens/payment_list/payment_list_screen.dart';
+import 'package:vcsl_pay/src/screens/statements/statement_screen.dart';
 
 class DestinationControl extends StatefulWidget {
   final int takenPageIndex;

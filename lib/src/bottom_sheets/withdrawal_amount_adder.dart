@@ -3,12 +3,12 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_symbols_icons/symbols.dart';
-import 'package:walls_schedules_pay/src/api/finance_api.dart';
-import 'package:walls_schedules_pay/src/api/management_api.dart';
-import 'package:walls_schedules_pay/src/constants/image_assets.dart';
-import 'package:walls_schedules_pay/src/dialogs/information_popup.dart';
-import 'package:walls_schedules_pay/src/models/user_data_modules.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/api/finance_api.dart';
+import 'package:vcsl_pay/src/api/management_api.dart';
+import 'package:vcsl_pay/src/constants/image_assets.dart';
+import 'package:vcsl_pay/src/dialogs/information_popup.dart';
+import 'package:vcsl_pay/src/models/user_data_modules.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class WithdrawalAmountAdder extends ConsumerStatefulWidget {
   final Function({required double amount, required UserDataModel receiver}) onAmountAdded;

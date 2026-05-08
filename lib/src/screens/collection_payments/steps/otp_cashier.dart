@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:pinput/pinput.dart';
-import 'package:walls_schedules_pay/src/models/collectors_modules.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/models/collectors_modules.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class OtpCashierStep extends ConsumerStatefulWidget {
   final Function(String) onOtpEntered;

@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:pinput/pinput.dart';
-import 'package:walls_schedules_pay/src/constants/image_assets.dart';
-import 'package:walls_schedules_pay/src/models/finance_modules.dart';
-import 'package:walls_schedules_pay/src/screens/make_payments/steps/pin_employee.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/constants/image_assets.dart';
+import 'package:vcsl_pay/src/models/finance_modules.dart';
+import 'package:vcsl_pay/src/screens/make_payments/steps/pin_employee.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class OtpCashier extends ConsumerStatefulWidget {
   final MakePaymentsModule paymentData;

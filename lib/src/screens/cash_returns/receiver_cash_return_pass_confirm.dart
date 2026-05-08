@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_symbols_icons/symbols.dart';
-import 'package:walls_schedules_pay/src/api/finance_api.dart';
-import 'package:walls_schedules_pay/src/common_wdgets/inputs.dart';
-import 'package:walls_schedules_pay/src/constants/image_assets.dart';
-import 'package:walls_schedules_pay/src/dialogs/information_popup.dart';
-import 'package:walls_schedules_pay/src/models/finance_modules.dart';
-import 'package:walls_schedules_pay/src/riverpod/user_data_pods.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/api/finance_api.dart';
+import 'package:vcsl_pay/src/common_wdgets/inputs.dart';
+import 'package:vcsl_pay/src/constants/image_assets.dart';
+import 'package:vcsl_pay/src/dialogs/information_popup.dart';
+import 'package:vcsl_pay/src/models/finance_modules.dart';
+import 'package:vcsl_pay/src/riverpod/user_data_pods.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class ReceiverCashReturnPassConfirm extends ConsumerStatefulWidget {
   final CashierCashReturnModule cashReturnData;

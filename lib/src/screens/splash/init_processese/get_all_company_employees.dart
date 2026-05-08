@@ -1,8 +1,8 @@
 import 'dart:developer' as dev;
 
-import 'package:walls_schedules_pay/src/api/department_api.dart';
-import 'package:walls_schedules_pay/src/local_store/sqlite/db.dart';
-import 'package:walls_schedules_pay/src/models/employees_modules.dart';
+import 'package:vcsl_pay/src/api/department_api.dart';
+import 'package:vcsl_pay/src/local_store/sqlite/db.dart';
+import 'package:vcsl_pay/src/models/employees_modules.dart';
 
 class GetAllCompanyEmployees {
   // Private constructor

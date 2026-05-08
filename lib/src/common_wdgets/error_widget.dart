@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:walls_schedules_pay/src/constants/image_assets.dart';
+import 'package:vcsl_pay/src/constants/image_assets.dart';
 
 class WallsErrorWidget extends StatelessWidget {
   final Function? onRetry;

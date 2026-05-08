@@ -1,4 +1,4 @@
-package com.example.walls_schedules_pay
+package com.example.vcsl_pay
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -1,9 +1,9 @@
-import 'package:walls_schedules_pay/src/api/base_api.dart';
-import 'package:walls_schedules_pay/src/constants/gen.dart';
-import 'package:walls_schedules_pay/src/local_store/pref_store/user_information.dart';
-import 'package:walls_schedules_pay/src/models/gen_models.dart';
-import 'package:walls_schedules_pay/src/models/user_data_modules.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/api/base_api.dart';
+import 'package:vcsl_pay/src/constants/gen.dart';
+import 'package:vcsl_pay/src/local_store/pref_store/user_information.dart';
+import 'package:vcsl_pay/src/models/gen_models.dart';
+import 'package:vcsl_pay/src/models/user_data_modules.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class AuthApi {
   final String _loginEndpoint = "/auth/login/manager";
@@ -149,8 +149,13 @@ class AuthApi {
   }
 
   Future<AnswerState> logout() async {
+    final loginData =
+        await UserInformationPrefStore.instance.getLoginInfo();
     final ans = await BaseApi.sendPostApiRequestGeneral(
-      data: {},
+      data: {
+        "loginKey": loginData?.loginKey ?? "",
+        "loginSecret": loginData?.loginSecret ?? "",
+      },
       url: "${BaseApi.baseUrl}$_logoutEndpoint",
       headers: {},
     );

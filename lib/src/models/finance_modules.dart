@@ -1,8 +1,8 @@
-import 'package:walls_schedules_pay/src/constants/enums.dart';
-import 'package:walls_schedules_pay/src/models/employees_modules.dart';
-import 'package:walls_schedules_pay/src/models/gen_models.dart';
-import 'package:walls_schedules_pay/src/models/user_data_modules.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/constants/enums.dart';
+import 'package:vcsl_pay/src/models/employees_modules.dart';
+import 'package:vcsl_pay/src/models/gen_models.dart';
+import 'package:vcsl_pay/src/models/user_data_modules.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class ActiveCashierModule {
   final String managerId;

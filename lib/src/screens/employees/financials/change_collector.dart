@@ -5,12 +5,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:loading_animation_widget/loading_animation_widget.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:pinput/pinput.dart';
-import 'package:walls_schedules_pay/src/api/collectors_api.dart';
-import 'package:walls_schedules_pay/src/api/finance_api.dart';
-import 'package:walls_schedules_pay/src/common_wdgets/inputs.dart';
-import 'package:walls_schedules_pay/src/dialogs/information_popup.dart';
-import 'package:walls_schedules_pay/src/models/collectors_modules.dart';
-import 'package:walls_schedules_pay/src/models/finance_modules.dart';
+import 'package:vcsl_pay/src/api/collectors_api.dart';
+import 'package:vcsl_pay/src/api/finance_api.dart';
+import 'package:vcsl_pay/src/common_wdgets/inputs.dart';
+import 'package:vcsl_pay/src/dialogs/information_popup.dart';
+import 'package:vcsl_pay/src/models/collectors_modules.dart';
+import 'package:vcsl_pay/src/models/finance_modules.dart';
 
 class ChangeCollector extends ConsumerStatefulWidget {
   final String employeeId;

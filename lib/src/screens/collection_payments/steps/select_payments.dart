@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
-import 'package:walls_schedules_pay/src/api/collectors_api.dart';
-import 'package:walls_schedules_pay/src/common_wdgets/error_widget.dart';
-import 'package:walls_schedules_pay/src/models/collectors_modules.dart';
+import 'package:vcsl_pay/src/api/collectors_api.dart';
+import 'package:vcsl_pay/src/common_wdgets/error_widget.dart';
+import 'package:vcsl_pay/src/models/collectors_modules.dart';
 import 'package:loading_animation_widget/loading_animation_widget.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class SelectPaymentsStep extends ConsumerStatefulWidget {
   final String collectorId;

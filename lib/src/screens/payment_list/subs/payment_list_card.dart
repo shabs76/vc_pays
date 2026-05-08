@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import 'package:material_symbols_icons/symbols.dart';
-import 'package:walls_schedules_pay/src/constants/image_assets.dart';
-import 'package:walls_schedules_pay/src/models/finance_modules.dart';
-import 'package:walls_schedules_pay/src/riverpod/payment_list_provider.dart';
-import 'package:walls_schedules_pay/src/screens/payment_list/subs/cancel_penalties_bottomsheet.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/constants/image_assets.dart';
+import 'package:vcsl_pay/src/models/finance_modules.dart';
+import 'package:vcsl_pay/src/riverpod/payment_list_provider.dart';
+import 'package:vcsl_pay/src/screens/payment_list/subs/cancel_penalties_bottomsheet.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class PaymentListCard extends ConsumerWidget {
   final PaymentListItemModule payment;

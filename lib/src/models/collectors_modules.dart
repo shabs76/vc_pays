@@ -1,5 +1,5 @@
-import 'package:walls_schedules_pay/src/constants/enums.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/constants/enums.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class CashCollectorInfoModule {
   String collectionId;

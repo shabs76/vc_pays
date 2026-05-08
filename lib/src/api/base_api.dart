@@ -2,14 +2,14 @@ import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
-import 'package:walls_schedules_pay/src/app.dart';
-import 'package:walls_schedules_pay/src/dialogs/login_has_expired_popup.dart';
-import 'package:walls_schedules_pay/src/local_store/pref_store/user_information.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/app.dart';
+import 'package:vcsl_pay/src/dialogs/login_has_expired_popup.dart';
+import 'package:vcsl_pay/src/local_store/pref_store/user_information.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class BaseApi {
   BaseApi._();
-  static const String local = "http://192.168.0.12:2400";
+  static const String local = "http://192.168.0.28:2400";
   static const String staging = "https://test.hr.api.walls.co.tz";
   static const String production = "https://hr.api.walls.co.tz";
 

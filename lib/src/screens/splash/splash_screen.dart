@@ -4,11 +4,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:loading_animation_widget/loading_animation_widget.dart';
 import 'package:material_symbols_icons/symbols.dart';
-import 'package:walls_schedules_pay/src/constants/image_assets.dart';
-import 'package:walls_schedules_pay/src/constants/screen_routes.dart';
-import 'package:walls_schedules_pay/src/local_store/pref_store/user_information.dart';
-import 'package:walls_schedules_pay/src/riverpod/user_data_pods.dart';
-// import 'package:walls_schedules_pay/src/screens/splash/init_processese/get_all_company_employees.dart';
+import 'package:vcsl_pay/src/constants/image_assets.dart';
+import 'package:vcsl_pay/src/constants/screen_routes.dart';
+import 'package:vcsl_pay/src/local_store/pref_store/user_information.dart';
+import 'package:vcsl_pay/src/riverpod/user_data_pods.dart';
+// import 'package:vcsl_pay/src/screens/splash/init_processese/get_all_company_employees.dart';
 
 class SplashScreen extends ConsumerStatefulWidget {
   const SplashScreen({super.key});

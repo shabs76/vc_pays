@@ -3,12 +3,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:pinput/pinput.dart';
-import 'package:walls_schedules_pay/src/api/finance_api.dart';
-import 'package:walls_schedules_pay/src/constants/image_assets.dart';
-import 'package:walls_schedules_pay/src/dialogs/information_popup.dart';
-import 'package:walls_schedules_pay/src/models/finance_modules.dart';
-import 'package:walls_schedules_pay/src/riverpod/user_data_pods.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/api/finance_api.dart';
+import 'package:vcsl_pay/src/constants/image_assets.dart';
+import 'package:vcsl_pay/src/dialogs/information_popup.dart';
+import 'package:vcsl_pay/src/models/finance_modules.dart';
+import 'package:vcsl_pay/src/riverpod/user_data_pods.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class PinEmployee extends ConsumerStatefulWidget {
   final MakePaymentsModule paymentData;

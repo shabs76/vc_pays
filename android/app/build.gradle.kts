@@ -6,8 +6,8 @@ plugins {
 }
 
 android {
-    namespace = "com.example.walls_schedules_pay"
-    compileSdk = flutter.compileSdkVersion
+    namespace = "com.example.vcsl_pay"
+    compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
@@ -21,7 +21,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.walls_schedules_pay"
+        applicationId = "com.example.vcsl_pay"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

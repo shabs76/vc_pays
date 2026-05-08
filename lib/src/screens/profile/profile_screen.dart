@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_symbols_icons/symbols.dart';
-import 'package:walls_schedules_pay/src/api/auth_api.dart';
-import 'package:walls_schedules_pay/src/constants/screen_routes.dart';
-import 'package:walls_schedules_pay/src/dialogs/profile/change_password_popup.dart';
-import 'package:walls_schedules_pay/src/dialogs/profile/change_phonenumber_popup.dart';
-import 'package:walls_schedules_pay/src/dialogs/profile/edit_profile_data_popup.dart';
-import 'package:walls_schedules_pay/src/local_store/pref_store/user_information.dart';
-import 'package:walls_schedules_pay/src/riverpod/user_data_pods.dart';
+import 'package:vcsl_pay/src/api/auth_api.dart';
+import 'package:vcsl_pay/src/constants/screen_routes.dart';
+import 'package:vcsl_pay/src/dialogs/profile/change_password_popup.dart';
+import 'package:vcsl_pay/src/dialogs/profile/change_phonenumber_popup.dart';
+import 'package:vcsl_pay/src/dialogs/profile/edit_profile_data_popup.dart';
+import 'package:vcsl_pay/src/local_store/pref_store/user_information.dart';
+import 'package:vcsl_pay/src/riverpod/user_data_pods.dart';
 
 class ProfileScreen extends ConsumerStatefulWidget {
   const ProfileScreen({super.key});

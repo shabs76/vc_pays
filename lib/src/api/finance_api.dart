@@ -1,9 +1,9 @@
 import 'package:intl/intl.dart';
-import 'package:walls_schedules_pay/src/api/base_api.dart';
-import 'package:walls_schedules_pay/src/constants/gen.dart';
-import 'package:walls_schedules_pay/src/local_store/pref_store/user_information.dart';
-import 'package:walls_schedules_pay/src/models/finance_modules.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/api/base_api.dart';
+import 'package:vcsl_pay/src/constants/gen.dart';
+import 'package:vcsl_pay/src/local_store/pref_store/user_information.dart';
+import 'package:vcsl_pay/src/models/finance_modules.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class FinanceApi {
   FinanceApi._();

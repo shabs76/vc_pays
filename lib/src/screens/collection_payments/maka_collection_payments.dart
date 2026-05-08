@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:walls_schedules_pay/src/api/collectors_api.dart';
-import 'package:walls_schedules_pay/src/models/collectors_modules.dart';
-import 'package:walls_schedules_pay/src/screens/collection_payments/steps/otp_cashier.dart';
-import 'package:walls_schedules_pay/src/screens/collection_payments/steps/pin_collector.dart';
-import 'package:walls_schedules_pay/src/screens/collection_payments/steps/select_collector.dart';
-import 'package:walls_schedules_pay/src/screens/collection_payments/steps/select_payments.dart';
+import 'package:vcsl_pay/src/api/collectors_api.dart';
+import 'package:vcsl_pay/src/models/collectors_modules.dart';
+import 'package:vcsl_pay/src/screens/collection_payments/steps/otp_cashier.dart';
+import 'package:vcsl_pay/src/screens/collection_payments/steps/pin_collector.dart';
+import 'package:vcsl_pay/src/screens/collection_payments/steps/select_collector.dart';
+import 'package:vcsl_pay/src/screens/collection_payments/steps/select_payments.dart';
 import 'package:loading_animation_widget/loading_animation_widget.dart';
 
 enum CollectionStep {

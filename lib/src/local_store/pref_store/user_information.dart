@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:walls_schedules_pay/src/models/user_data_modules.dart';
+import 'package:vcsl_pay/src/models/user_data_modules.dart';
 
 class UserInformationPrefStore {
   // Private constructor

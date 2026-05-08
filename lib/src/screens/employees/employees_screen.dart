@@ -3,15 +3,15 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:loading_animation_widget/loading_animation_widget.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:walls_schedules_pay/src/api/finance_api.dart';
-import 'package:walls_schedules_pay/src/common_wdgets/error_widget.dart';
-import 'package:walls_schedules_pay/src/common_wdgets/inputs.dart';
-import 'package:walls_schedules_pay/src/constants/image_assets.dart';
-import 'package:walls_schedules_pay/src/dialogs/information_popup.dart';
-import 'package:walls_schedules_pay/src/models/finance_modules.dart';
-import 'package:walls_schedules_pay/src/screens/employees/financials/employee_finacials.dart';
-import 'package:walls_schedules_pay/src/screens/employees/subs/send_individual_text_bottom_sheet.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/api/finance_api.dart';
+import 'package:vcsl_pay/src/common_wdgets/error_widget.dart';
+import 'package:vcsl_pay/src/common_wdgets/inputs.dart';
+import 'package:vcsl_pay/src/constants/image_assets.dart';
+import 'package:vcsl_pay/src/dialogs/information_popup.dart';
+import 'package:vcsl_pay/src/models/finance_modules.dart';
+import 'package:vcsl_pay/src/screens/employees/financials/employee_finacials.dart';
+import 'package:vcsl_pay/src/screens/employees/subs/send_individual_text_bottom_sheet.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class EmployeesScreen extends ConsumerStatefulWidget {
   const EmployeesScreen({super.key});

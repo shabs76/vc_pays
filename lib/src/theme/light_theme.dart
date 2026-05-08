@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 
 class WallsLightColors {
   static const wallsOrage = Color(0xFFFE6D01);
-  static const wallsGreen = Color(0xFF02C70D);
-  static const wallsLightGreen = Color(0xFFC2EDBE);
+  static const wallsGreen = Color(0xFF2b3dff);
+  static const wallsLightGreen = Color.fromARGB(255, 95, 107, 247);
   static const onSurface = Color(0xFF1A120C);
   static const wallsLightOrange = Color(0xFFF7EEE4);
   static const wallsContainer = Colors.white;
@@ -169,7 +169,7 @@ ThemeData lightTheme = ThemeData(
     surfaceContainerHighest: WallsLightColors.inputsFill,
     outlineVariant: WallsLightColors.wallsLightGreyone,
     shadow: WallsLightColors.wallsShadow,
-    outline: Color.fromARGB(255, 84, 239, 91),
+    outline: WallsLightColors.wallsGreen,
     tertiary: WallsLightColors.wallsOrage,
     onTertiary: Colors.white,
     tertiaryContainer: WallsLightColors.wallsLightOrange,

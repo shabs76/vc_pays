@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:walls_schedules_pay/src/models/finance_modules.dart';
-import 'package:walls_schedules_pay/src/screens/employees/financials/cash_colectors_list.dart';
-import 'package:walls_schedules_pay/src/screens/employees/financials/payment_history.dart';
-import 'package:walls_schedules_pay/src/screens/employees/financials/pending_payments.dart';
+import 'package:vcsl_pay/src/models/finance_modules.dart';
+import 'package:vcsl_pay/src/screens/employees/financials/cash_colectors_list.dart';
+import 'package:vcsl_pay/src/screens/employees/financials/payment_history.dart';
+import 'package:vcsl_pay/src/screens/employees/financials/pending_payments.dart';
 
 class EmployeeFinacials extends ConsumerStatefulWidget {
   final FinanceEmployeeModels employee;

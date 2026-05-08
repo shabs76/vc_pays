@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_symbols_icons/symbols.dart';
 import 'package:pinput/pinput.dart';
-import 'package:walls_schedules_pay/src/constants/image_assets.dart';
-import 'package:walls_schedules_pay/src/models/finance_modules.dart';
-import 'package:walls_schedules_pay/src/models/user_data_modules.dart';
-import 'package:walls_schedules_pay/src/screens/cash_returns/receiver_cash_return_pass_confirm.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/constants/image_assets.dart';
+import 'package:vcsl_pay/src/models/finance_modules.dart';
+import 'package:vcsl_pay/src/models/user_data_modules.dart';
+import 'package:vcsl_pay/src/screens/cash_returns/receiver_cash_return_pass_confirm.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class OtpCashierConfirm extends ConsumerStatefulWidget {
   final bool isClosing;

@@ -1,4 +1,4 @@
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class AnswerState {
   String state;

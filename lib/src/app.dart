@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:walls_schedules_pay/src/localization/app_localizations.dart';
-import 'package:walls_schedules_pay/src/constants/screen_routes.dart';
-import 'package:walls_schedules_pay/src/main_screen.dart';
-import 'package:walls_schedules_pay/src/screens/auth/login.dart';
-import 'package:walls_schedules_pay/src/screens/splash/splash_screen.dart';
-import 'package:walls_schedules_pay/src/screens/starter/starter_screen.dart';
-// import 'package:walls_schedules_pay/src/theme/dark_theme.dart';
-import 'package:walls_schedules_pay/src/theme/light_theme.dart';
+import 'package:vcsl_pay/src/localization/app_localizations.dart';
+import 'package:vcsl_pay/src/constants/screen_routes.dart';
+import 'package:vcsl_pay/src/main_screen.dart';
+import 'package:vcsl_pay/src/screens/auth/login.dart';
+import 'package:vcsl_pay/src/screens/splash/splash_screen.dart';
+import 'package:vcsl_pay/src/screens/starter/starter_screen.dart';
+// import 'package:vcsl_pay/src/theme/dark_theme.dart';
+import 'package:vcsl_pay/src/theme/light_theme.dart';
 
 GlobalKey<NavigatorState> ourNavigatorKey = GlobalKey<NavigatorState>();
 

@@ -3,13 +3,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_symbols_icons/symbols.dart';
-import 'package:walls_schedules_pay/src/api/auth_api.dart';
-import 'package:walls_schedules_pay/src/common_wdgets/inputs.dart';
-import 'package:walls_schedules_pay/src/constants/image_assets.dart';
-import 'package:walls_schedules_pay/src/constants/screen_routes.dart';
-import 'package:walls_schedules_pay/src/riverpod/user_data_pods.dart';
-// import 'package:walls_schedules_pay/src/screens/splash/init_processese/get_all_company_employees.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/api/auth_api.dart';
+import 'package:vcsl_pay/src/common_wdgets/inputs.dart';
+import 'package:vcsl_pay/src/constants/image_assets.dart';
+import 'package:vcsl_pay/src/constants/screen_routes.dart';
+import 'package:vcsl_pay/src/riverpod/user_data_pods.dart';
+// import 'package:vcsl_pay/src/screens/splash/init_processese/get_all_company_employees.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
 
 class LoginScreen extends ConsumerStatefulWidget {
   const LoginScreen({super.key});

@@ -4,16 +4,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:loading_animation_widget/loading_animation_widget.dart';
 import 'package:material_symbols_icons/symbols.dart';
-import 'package:walls_schedules_pay/src/api/finance_api.dart';
-import 'package:walls_schedules_pay/src/common_wdgets/error_widget.dart';
-import 'package:walls_schedules_pay/src/common_wdgets/inputs.dart';
-import 'package:walls_schedules_pay/src/dialogs/information_popup.dart';
-import 'package:walls_schedules_pay/src/dialogs/transactions/primary_pending_amount.dart';
-import 'package:walls_schedules_pay/src/dialogs/warning_deny_accepty_popup.dart';
-import 'package:walls_schedules_pay/src/models/finance_modules.dart';
-import 'package:walls_schedules_pay/src/screens/payment_list/subs/payment_list_card.dart';
-import 'package:walls_schedules_pay/src/tools/formarters.dart';
-import 'package:walls_schedules_pay/src/riverpod/payment_list_provider.dart';
+import 'package:vcsl_pay/src/api/finance_api.dart';
+import 'package:vcsl_pay/src/common_wdgets/error_widget.dart';
+import 'package:vcsl_pay/src/common_wdgets/inputs.dart';
+import 'package:vcsl_pay/src/dialogs/information_popup.dart';
+import 'package:vcsl_pay/src/dialogs/transactions/primary_pending_amount.dart';
+import 'package:vcsl_pay/src/dialogs/warning_deny_accepty_popup.dart';
+import 'package:vcsl_pay/src/models/finance_modules.dart';
+import 'package:vcsl_pay/src/screens/payment_list/subs/payment_list_card.dart';
+import 'package:vcsl_pay/src/tools/formarters.dart';
+import 'package:vcsl_pay/src/riverpod/payment_list_provider.dart';
 
 class PaymentListScreen extends ConsumerStatefulWidget {
   const PaymentListScreen({super.key});

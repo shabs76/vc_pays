@@ -4,10 +4,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:loading_animation_widget/loading_animation_widget.dart';
 import 'package:material_symbols_icons/symbols.dart';
-import 'package:walls_schedules_pay/src/api/collectors_api.dart';
-import 'package:walls_schedules_pay/src/common_wdgets/inputs.dart';
-import 'package:walls_schedules_pay/src/models/collectors_modules.dart';
-import 'package:walls_schedules_pay/src/screens/collectors/collectors_details/collectors_beneficiaries.dart';
+import 'package:vcsl_pay/src/api/collectors_api.dart';
+import 'package:vcsl_pay/src/common_wdgets/inputs.dart';
+import 'package:vcsl_pay/src/models/collectors_modules.dart';
+import 'package:vcsl_pay/src/screens/collectors/collectors_details/collectors_beneficiaries.dart';
 
 class CollectorsList extends ConsumerStatefulWidget {
   const CollectorsList({super.key});
